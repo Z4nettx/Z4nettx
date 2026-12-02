@@ -72,8 +72,19 @@ I'm also finishing my technical course in **Systems Development at SENAI**, grad
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/eduardozanettiluis)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eduardozanettiluis@gmail.com)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/533714947579052045)
+<a href="https://linkedin.com/in/eduardozanettiluis"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linkedin&theme=light">
+  <img alt="LinkedIn" src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="56">
+</picture></a>
+&nbsp;&nbsp;
+<a href="mailto:eduardozanettiluis@gmail.com"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gmail&theme=light">
+  <img alt="Email" src="https://skillicons.dev/icons?i=gmail&theme=dark" width="56">
+</picture></a>
+&nbsp;&nbsp;
+<a href="https://discord.com/users/533714947579052045"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=discord&theme=light">
+  <img alt="Discord" src="https://skillicons.dev/icons?i=discord&theme=dark" width="56">
+</picture></a>
 
 </div>
