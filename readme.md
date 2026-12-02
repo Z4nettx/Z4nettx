@@ -10,12 +10,12 @@
 
 ## About me
 
-I'm a fullstack developer from Santo Andre, Brazil. I'm finishing my technical degree in **Systems Development at SENAI** (graduating in December 2026), and I was a **Diamond student** in 2025.2.
+I'm a fullstack developer shaped by **WorldSkills**. I take part in **WorldSkills Brazil in the state of Sao Paulo (SPSkills)**, in **Skill #17 (Web Technologies)**, where tests have us build entire websites in just three hours. Training for it, under pressure and against the clock, gave me discipline, focus on the goal and full dedication, and I bring that to every challenge I face in life.
 
-I competed in **Skill #17 (Web Technologies)** at the Brazilian vocational skills competition, **SPSkills**. That experience taught me to ship clean, working code under tight deadlines, and I bring the same discipline to everyday projects.
+I'm also finishing my technical course in **Systems Development at SENAI**, graduating in December 2026.
 
 - Back-end with **PHP 8** and **Laravel**, focused on APIs, authentication and business rules
-- Front-end with **Vue 3** (Composition API) and responsive layouts
+- Front-end with **Vue 3** (Composition API): reusable components, API consumption via Fetch and Axios, routing, state management with Pinia and responsive layouts
 - Currently learning **Python** (FastAPI and Pandas)
 
 ## Tech stack
@@ -25,8 +25,8 @@ I competed in **Skill #17 (Web Technologies)** at the Brazilian vocational skill
 **Back-end**
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,laravel,nodejs,express,mysql,sqlite&theme=light">
-  <img alt="PHP, Laravel, Node.js, Express, MySQL, SQLite" src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,mysql,sqlite&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,laravel,nodejs,mysql,sqlite&theme=light">
+  <img alt="PHP, Laravel, Node.js, MySQL, SQLite" src="https://skillicons.dev/icons?i=php,laravel,nodejs,mysql,sqlite&theme=dark">
 </picture>
 
 **Front-end**
@@ -49,10 +49,10 @@ I competed in **Skill #17 (Web Technologies)** at the Brazilian vocational skill
 
 <div align="center">
 
-<a href="https://github.com/Z4nettx/SENAI-SPSkills-2026"><img src="assets/card-spskills.svg" alt="SENAI-SPSkills-2026" width="420"></a>
-<a href="https://github.com/Z4nettx/liveable-app"><img src="assets/card-liveable.svg" alt="Liveable" width="420"></a>
-<a href="https://github.com/Z4nettx/DiarioCatolico"><img src="assets/card-diariocatolico.svg" alt="DiarioCatolico" width="420"></a>
-<a href="https://github.com/Z4nettx/SENAI-1DSA-CodingFuture"><img src="assets/card-codingfuture.svg" alt="SENAI-1DSA-CodingFuture" width="420"></a>
+<a href="https://github.com/Z4nettx/SENAI-SPSkills-2026"><img src="assets/card-spskills.svg" alt="SENAI-SPSkills-2026" width="48%"></a>
+<a href="https://github.com/Z4nettx/liveable-app"><img src="assets/card-liveable.svg" alt="Liveable" width="48%"></a>
+<a href="https://github.com/Z4nettx/DiarioCatolico"><img src="assets/card-diariocatolico.svg" alt="DiarioCatolico" width="48%"></a>
+<a href="https://github.com/Z4nettx/SENAI-1DSA-CodingFuture"><img src="assets/card-codingfuture.svg" alt="SENAI-1DSA-CodingFuture" width="48%"></a>
 
 </div>
 
