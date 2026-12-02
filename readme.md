@@ -72,19 +72,25 @@ I'm also finishing my technical course in **Systems Development at SENAI**, grad
 
 <div align="center">
 
-<a href="https://linkedin.com/in/eduardozanettiluis"><picture>
+<a href="https://linkedin.com/in/eduardozanettiluis">
+<picture>
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linkedin&theme=light">
   <img alt="LinkedIn" src="https://skillicons.dev/icons?i=linkedin&theme=dark" width="56">
-</picture></a>
+</picture>
+</a>
 &nbsp;&nbsp;
-<a href="mailto:eduardozanettiluis@gmail.com"><picture>
+<a href="mailto:eduardozanettiluis@gmail.com">
+<picture>
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=gmail&theme=light">
   <img alt="Email" src="https://skillicons.dev/icons?i=gmail&theme=dark" width="56">
-</picture></a>
+</picture>
+</a>
 &nbsp;&nbsp;
-<a href="https://discord.com/users/533714947579052045"><picture>
+<a href="https://discord.com/users/533714947579052045">
+<picture>
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=discord&theme=light">
   <img alt="Discord" src="https://skillicons.dev/icons?i=discord&theme=dark" width="56">
-</picture></a>
+</picture>
+</a>
 
 </div>
